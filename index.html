@@ -1,0 +1,85 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>KALKULATOR</title>
+    <style type="text/css">
+        body {
+            background-color: #fcede2;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+        }
+    </style>
+</head>
+
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="3" style="background-color:azure">
+
+        <tr>
+            <td colspan="2" align="center">
+                <h1 style="margin:0;">KALKULATOR</h1>
+
+            </td>
+        </tr>
+
+        <tr>
+            <td align="center">
+
+                <table border="0" cellspacing="0" style="background-color:azure">
+                    <tr>
+                        <td align="center">
+
+
+                            <form name="aritmatika">
+                                <table>
+
+                                    <tr>
+                                        <td>Input bilangan 1: </td>
+                                        <td><input type="number" name="angka1" size="30"></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Input bilangan 2: </td>
+                                        <td><input type="number" name="angka2" size="30"></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td></td>
+                                        <td>
+                                            <button type="button" onclick="proses('+')">+</button>
+                                            <button type="button" onclick="proses('-')">-</button>
+                                            <button type="button" onclick="proses('*')">x</button>
+                                            <button type="button" onclick="proses('/')">/</button>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Hasil: </td>
+                                        <td><input type="text" id="hasil" readonly></td>
+                                    </tr>
+
+                                </table>
+                            </form>
+
+                            <script>
+                                function proses(op) {
+                                    let a = Number(document.aritmatika.angka1.value);
+                                    let b = Number(document.aritmatika.angka2.value);
+                                    let h = 0;
+
+                                    if (op === '+') h = a + b;
+                                    else if (op === '-') h = a - b;
+                                    else if (op === '*') h = a * b;
+                                    else if (op === '/') h = a / b;
+
+                                    document.getElementById("hasil").value = h;
+                                }
+                            </script>
+
+                        </td>
+                    </tr>
+                </table>
+
+</body>
+
+</html>
